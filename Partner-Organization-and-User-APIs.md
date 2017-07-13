@@ -49,3 +49,90 @@ Creates a new organization.
    "responseCode":"OK"
 }
 ```
+
+### Update Organization
+
+`PATCH - <BASE_URL>/api/partner-org/v1/update`
+
+Updates an existing organization.
+
+**Request**
+* `Request Body` - organization details
+
+```javascript
+{
+  "request":{  
+      "orgId": "Identifier of the organization", //required
+      "orgName": "name of the organization", //optional
+      "description": "description", //optional
+   }
+}
+```
+
+**Response**
+
+```javascript
+{  
+   "id":"api.org.update",
+   "ver":"1.0",
+   "ts":"YYYY-MM-DDThh:mm:ssZ+/-nn.nn",
+   "params":{  
+      "resmsgid":"",
+      "msgid":"",
+      "err":"0",
+      "status":"SUCCESS",
+      "errmsg":"Operation successful"
+   },
+   "result":{  
+        "response": "SUCCESS"
+   },
+   "responseCode":"OK"
+}
+```
+
+### Create User
+
+`POST - <BASE_URL>/api/partner-user/v1/create`
+
+Creates a new user.
+
+**Request**
+* `Request Body` - user details
+
+```javascript
+{
+  "request":{  
+      "firstName": "first name of the user", //required
+      "lastName": "last name of the user", //optional
+      "provider": "QCI", //required
+      "email": "user.email@test.com", //required
+      "emailVerified": true, //required
+      "userName": "username.unique",
+      "phone": "9900032121",
+      "phoneVerified": true
+   }
+}
+```
+
+**Response**
+* userId - Identifier of the created user
+
+```javascript
+{  
+   "id":"api.user.create",
+   "ver":"1.0",
+   "ts":"YYYY-MM-DDThh:mm:ssZ+/-nn.nn",
+   "params":{  
+      "resmsgid":"",
+      "msgid":"",
+      "err":"0",
+      "status":"SUCCESS",
+      "errmsg":"Operation successful"
+   },
+   "result":{  
+        "response": "SUCCESS",
+        "userId": "0122852840502968322"
+   },
+   "responseCode":"OK"
+}
+```
