@@ -197,7 +197,7 @@ Adds a member to the organization
       "externalId": "identifier of the organization in the partner system", //required
       "source": "identifier of the partner, e.g.: QCI", //required
       "username": "username with which the user is created", // required
-      "role": "member/admin", //optional, default to member if not provided
+      "role": "member/content-creator/admin", //optional, default to member if not provided
    }
 }
 ```
