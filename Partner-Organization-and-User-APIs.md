@@ -3,7 +3,7 @@ Partners can import their organizations and users into Sunbird using the partner
 * [Create Organization](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs#create-organization)
 * [Update Organization](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs#update-organization)
 * [Create User](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs#create-user)
-* Update User
+* [Update User](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs#update-user)
 * Add Member to Organization
 * Remove Member from Organization
 
@@ -22,7 +22,7 @@ Creates a new organization.
       "orgName": "name of the organization", //required
       "description": "description", //optional
       "externalId": "identifier of the organization in the partner system", // required
-      "source": "identifier of the partner", //required
+      "source": "identifier of the partner, e.g.: QCI", //required
    }
 }
 ```
@@ -104,10 +104,10 @@ Creates a new user.
   "request":{  
       "firstName": "first name of the user", //required
       "lastName": "last name of the user", //optional
-      "provider": "QCI", //required
+      "provider": "identifier of the partner, e.g.: QCI", //required
       "email": "user.email@test.com", //required
       "emailVerified": true, //required
-      "userName": "username.unique",
+      "userName": "unique username for the user", //required
       "phone": "9900032121",
       "phoneVerified": true,
       "password": "password for the user to login into sunbird" //optional
@@ -155,7 +155,6 @@ Updates an existing user.
       "lastName": "last name of the user", //optional
       "email": "user.email@test.com", //required
       "emailVerified": true, //required
-      "userName": "username.unique",
       "phone": "9900032121",
       "phoneVerified": true
    }
@@ -163,11 +162,91 @@ Updates an existing user.
 ```
 
 **Response**
-* userId - Identifier of the created user
 
 ```javascript
 {  
    "id":"api.user.update",
+   "ver":"1.0",
+   "ts":"YYYY-MM-DDThh:mm:ssZ+/-nn.nn",
+   "params":{  
+      "resmsgid":"",
+      "msgid":"",
+      "err":"0",
+      "status":"SUCCESS",
+      "errmsg":"Operation successful"
+   },
+   "result":{  
+        "response": "SUCCESS"
+   },
+   "responseCode":"OK"
+}
+```
+
+### Add Member
+
+`POST - <BASE_URL>/api/partner-org/v1/member/add`
+
+Adds a member to the organization
+
+**Request**
+* `Request Body` - membership details
+
+```javascript
+{
+  "request":{  
+      "externalId": "identifier of the organization in the partner system", //required
+      "source": "identifier of the partner, e.g.: QCI", //required
+      "username": "username with which the user is created", // required
+      "role": "member/admin", //optional, default to member if not provided
+   }
+}
+```
+
+**Response**
+
+```javascript
+{  
+   "id":"api.org.member.add",
+   "ver":"1.0",
+   "ts":"YYYY-MM-DDThh:mm:ssZ+/-nn.nn",
+   "params":{  
+      "resmsgid":"",
+      "msgid":"",
+      "err":"0",
+      "status":"SUCCESS",
+      "errmsg":"Operation successful"
+   },
+   "result":{  
+        "response": "SUCCESS"
+   },
+   "responseCode":"OK"
+}
+```
+
+### Remove Member
+
+`POST - <BASE_URL>/api/partner-org/v1/member/remove`
+
+Removes a member from an organization
+
+**Request**
+* `Request Body` - membership details
+
+```javascript
+{
+  "request":{  
+      "externalId": "identifier of the organization in the partner system", //required
+      "source": "identifier of the partner, e.g.: QCI", //required
+      "username": "username with which the user is created", // required
+   }
+}
+```
+
+**Response**
+
+```javascript
+{  
+   "id":"api.org.member.remove",
    "ver":"1.0",
    "ts":"YYYY-MM-DDThh:mm:ssZ+/-nn.nn",
    "params":{  
