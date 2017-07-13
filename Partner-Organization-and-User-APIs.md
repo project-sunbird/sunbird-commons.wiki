@@ -1,8 +1,8 @@
 Partners can import their organizations and users into Sunbird using the partner organization and user APIs. The API has the following resources:
 
-* Create Organization
-* Update Organization
-* Create User
+* [Create Organization](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs#create-organization)
+* [Update Organization](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs#update-organization)
+* [Create User](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs#create-user)
 * Update User
 * Add Member to Organization
 * Remove Member from Organization
