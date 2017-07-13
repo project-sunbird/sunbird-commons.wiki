@@ -9,7 +9,7 @@ Partners can import their organizations and users into Sunbird using the partner
 
 ### Create Organization
 
-`POST - <BASE_URL>/api/partner-org/v1/create`
+`POST - <BASE_URL>/api/org/v1/create`
 
 Creates a new organization.
 
@@ -52,7 +52,7 @@ Creates a new organization.
 
 ### Update Organization
 
-`PATCH - <BASE_URL>/api/partner-org/v1/update`
+`PATCH - <BASE_URL>/api/org/v1/update`
 
 Updates an existing organization.
 
@@ -62,7 +62,8 @@ Updates an existing organization.
 ```javascript
 {
   "request":{  
-      "orgId": "Identifier of the organization", //required
+      "externalId": "identifier of the organization in the partner system", // required
+      "source": "identifier of the partner, e.g.: QCI", //required
       "orgName": "name of the organization", //optional
       "description": "description", //optional
    }
@@ -92,7 +93,7 @@ Updates an existing organization.
 
 ### Create User
 
-`POST - <BASE_URL>/api/partner-user/v1/create`
+`POST - <BASE_URL>/api/user/v1/create`
 
 Creates a new user.
 
@@ -140,7 +141,7 @@ Creates a new user.
 
 ### Update User
 
-`POST - <BASE_URL>/api/partner-user/v1/update`
+`POST - <BASE_URL>/api/user/v1/update`
 
 Updates an existing user.
 
@@ -184,7 +185,7 @@ Updates an existing user.
 
 ### Add Member
 
-`POST - <BASE_URL>/api/partner-org/v1/member/add`
+`POST - <BASE_URL>/api/org/v1/member/add`
 
 Adds a member to the organization
 
@@ -225,7 +226,7 @@ Adds a member to the organization
 
 ### Remove Member
 
-`POST - <BASE_URL>/api/partner-org/v1/member/remove`
+`POST - <BASE_URL>/api/org/v1/member/remove`
 
 Removes a member from an organization
 
