@@ -197,7 +197,7 @@ Adds a member to the organization
   "request":{  
       "externalId": "identifier of the organization in the partner system", //required
       "source": "identifier of the partner, e.g.: QCI", //required
-      "username": "username with which the user is created", // required
+      "userName": "username with which the user is created", // required
       "role": "member/content-creator/admin", //optional, default to member if not provided
    }
 }
@@ -238,7 +238,7 @@ Removes a member from an organization
   "request":{  
       "externalId": "identifier of the organization in the partner system", //required
       "source": "identifier of the partner, e.g.: QCI", //required
-      "username": "username with which the user is created", // required
+      "userName": "username with which the user is created", // required
    }
 }
 ```
