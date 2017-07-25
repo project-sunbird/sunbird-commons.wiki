@@ -22,7 +22,7 @@ Creates a new organization.
       "orgName": "name of the organization", //required
       "description": "description", //optional
       "externalId": "identifier of the organization in the partner system", // required
-      "source": "identifier of the partner, e.g.: QCI", //required
+      "source": "identifier of the partner, e.g.: qci", //required
    }
 }
 ```
@@ -63,7 +63,7 @@ Updates an existing organization.
 {
   "request":{  
       "externalId": "identifier of the organization in the partner system", // required
-      "source": "identifier of the partner, e.g.: QCI", //required
+      "source": "identifier of the partner, e.g.: qci", //required
       "orgName": "name of the organization", //optional
       "description": "description", //optional
    }
@@ -105,7 +105,7 @@ Creates a new user.
   "request":{  
       "firstName": "first name of the user", //required
       "lastName": "last name of the user", //optional
-      "provider": "identifier of the partner, e.g.: QCI", //required
+      "provider": "identifier of the partner, e.g.: qci", //required
       "email": "user.email@test.com", //required
       "emailVerified": true, //required
       "userName": "unique username for the user", //required
@@ -151,7 +151,8 @@ Updates an existing user.
 ```javascript
 {
   "request":{
-      "userId": "0122852840502968322", //required  
+      "userName": "unique userName for the user", //required
+      "provider": "identifier of the partner, e.g.: qci", // required  
       "firstName": "first name of the user", //optional
       "lastName": "last name of the user", //optional
       "email": "user.email@test.com", //required
@@ -196,7 +197,7 @@ Adds a member to the organization
 {
   "request":{  
       "externalId": "identifier of the organization in the partner system", //required
-      "source": "identifier of the partner, e.g.: QCI", //required
+      "source": "identifier of the partner, e.g.: qci", //required
       "userName": "username with which the user is created", // required
       "role": "member/content-creator/admin", //optional, default to member if not provided
    }
@@ -237,7 +238,7 @@ Removes a member from an organization
 {
   "request":{  
       "externalId": "identifier of the organization in the partner system", //required
-      "source": "identifier of the partner, e.g.: QCI", //required
+      "source": "identifier of the partner, e.g.: qci", //required
       "userName": "username with which the user is created", // required
    }
 }
