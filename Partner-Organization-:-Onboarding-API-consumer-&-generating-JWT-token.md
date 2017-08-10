@@ -1,4 +1,4 @@
-## Prerequisites
+## Onboarding API consumer
 
 Following details should be provided for onboarding API consumer for partner organisation
 
@@ -53,5 +53,13 @@ base64UrlEncode(header) + "." + base64UrlEncode(payload) + signature_generated_i
 ```
 > Note: In jwt.io this token is shown in left side pane
 
+
+### Accessing the APIs using token
+
+The token generated in above step should be sent in `Authorization` header of the request with value `Bearer <token>`.  Example curl request
+
+```
+curl -H "Authorization: Bearer <token>" https://dev.open-sunbird.org/api/echo/hello
+```
 
 
