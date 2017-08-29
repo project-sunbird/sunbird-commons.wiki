@@ -1,5 +1,6 @@
-A tenant in sunbird will have the following features: 
-- Each tenant will have a unique channel, i.e. all the activities by users belonging to that tenant will be tagged by the tenant's channel id (activities include content creation, content consumption, etc).
+Sunbird allows creation and configuration of multiple tenants in a single instance:
+
+- Every tenant will have a unique channel, i.e. all the activities by users belonging to that tenant will be tagged by the tenant's channel id (activities include content creation, content consumption, etc).
 - Tenants have the option to setup a custom home page and configure the logo to be displayed for users who login to the tenant.
 - Tenants can create multiple sub organisations and add users to those organisations.
 
