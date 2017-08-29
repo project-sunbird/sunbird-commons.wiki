@@ -62,10 +62,12 @@ Creates a new organization.
 ```
 
 ## Custom Homepage & logo for tenants
-Sunbird supports overriding of default home page and configuring a custom home page and logo for each on-boarded tenant. 
+Sunbird supports overriding of default home page and configuring a custom home page and logo for each on-boarded tenant. Tenant should provide package containing the following files for customising the home page and logo:
 
-- The name of the home page html file should be "index.html".
-- logo of the tenant should be with the name "logo.png"
+- the home page html file should be named "index.html". All the dependent files (like js, css and images) used by the home page should be within the package and referred using relative paths from the "index.html".
+- logo of the tenant which should be with the name "logo.png"
 - optionally, tenants can also configure the following:
     - an icon (to be displayed as browser favicon) which should be named as "favicon.ico"
     - a poster image (to be used as flash screen in the mobile app) which should be named as "poster.png"
+
+All the above files should be placed within a folder whose name is same as the **"channel"** value of the tenant.
