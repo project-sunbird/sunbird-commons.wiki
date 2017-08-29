@@ -1,7 +1,7 @@
 Sunbird allows creation and configuration of multiple tenants in a single instance:
 
 - Every tenant will have a unique channel, i.e. all the activities by users belonging to that tenant will be tagged by the tenant's channel id (activities include content creation, content consumption, etc).
-- Tenants have the option to setup a custom home page and configure the logo to be displayed for users who login to the tenant.
+- Tenants have the option to setup a custom home page and configure the logo to be displayed for users who belong to the tenant.
 - Tenants can create multiple sub organisations and add users to those organisations.
 
 > Example: Each state will be a tenant on National Teacher Platform and all schools/institutes in that state will be created as sub-organisations under that tenant.
@@ -60,3 +60,12 @@ Creates a new organization.
    "responseCode":"OK"
 }
 ```
+
+## Custom Homepage & logo for tenants
+Sunbird supports overriding of default home page and configuring a custom home page and logo for each on-boarded tenant. 
+
+- The name of the home page html file should be "index.html".
+- logo of the tenant should be with the name "logo.png"
+- optionally, tenants can also configure the following:
+    - an icon (to be displayed as browser favicon) which should be named as "favicon.ico"
+    - a poster image (to be used as flash screen in the mobile app) which should be named as "poster.png"
