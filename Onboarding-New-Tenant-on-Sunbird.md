@@ -36,7 +36,7 @@ Creates a new organization.
 > **Note**: 
 >- **channel** value must be unique and must not contain any special characters and non-english characters.
 >- This channel value must be used as the "provider" while creating organizations and users for the tenants
->- The custom home page of the tenant will be available at the path **https://sunbird.url/\<channel>**
+>- The custom home page of the tenant will be available at the path **https://sunbird.url/<channel\>**
 
 **Response**
 * orgId - Identifier of the created organization
