@@ -8,6 +8,50 @@ Sunbird allows creation and configuration of multiple tenants in a single instan
 
 This wiki page explains the steps needed for partners to create and configure a tenant for themselves on Sunbird.
 
-## Creating Tenant Organisation 
+## Creating Tenant Organization 
+A tenant is nothing but a special type of organisation. Tenants can be created using the Create Organization API.
 
+`POST - <BASE_URL>/api/org/v1/create`
 
+Creates a new organization.
+
+**Request**
+* `Request Body` - organization details
+
+```javascript
+{
+  "request":{  
+      "orgName": "name of the tenant organization", //required
+      "description": "description", //optional
+      "isRootOrg": true, //this should be set to true for tenant organisation
+      "channel": "channel name of the partner, e.g.: ap", //required and must be unique across all tenants
+      "description": "description", //optional
+      "contactDetail": [ // required, contact details of the tenant contact person who can be contacted by users belonging to the tenant for any support. multiple contact details can be provided.
+        {"phone": "xxxxxxxxxx", "email": "xxx@yyyy.domain"}
+      ]
+   }
+}
+```
+
+**Response**
+* orgId - Identifier of the created organization
+
+```javascript
+{  
+   "id":"api.org.create",
+   "ver":"1.0",
+   "ts":"YYYY-MM-DDThh:mm:ssZ+/-nn.nn",
+   "params":{  
+      "resmsgid":"",
+      "msgid":"",
+      "err":"0",
+      "status":"SUCCESS",
+      "errmsg":"Operation successful"
+   },
+   "result":{  
+        "response": "SUCCESS",
+        "orgId": "0122852840502968322"
+   },
+   "responseCode":"OK"
+}
+```
