@@ -71,3 +71,7 @@ Sunbird supports overriding of default home page and configuring a custom home p
     - a poster image (to be used as flash screen in the mobile app) which should be named as "poster.png"
 
 All the above files should be placed within a folder whose name is same as the **"channel"** value of the tenant.
+
+### Sign In link from Custom Home Page
+Following link needs to be added at an appropriate place in the custom home page to provide login action for users.
+`<a href="/private/index" title="Sign In"><span>Sign In</span></a>`
