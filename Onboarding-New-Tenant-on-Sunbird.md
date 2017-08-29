@@ -73,5 +73,8 @@ Sunbird supports overriding of default home page and configuring a custom home p
 All the above files should be placed within a folder whose name is same as the **"channel"** value of the tenant.
 
 ### Sign In link from Custom Home Page
-Following link needs to be added at an appropriate place in the custom home page to provide login action for users.
+Following link needs to be added at an appropriate place in the custom home page to invoke sunbird portal login:
+
 `<a href="/private/index" title="Sign In"><span>Sign In</span></a>`
+
+## Create Sub Organizations in a tenant
