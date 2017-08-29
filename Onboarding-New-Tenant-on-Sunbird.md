@@ -78,4 +78,4 @@ Following link needs to be added at an appropriate place in the custom home page
 `<a href="/private/index" title="Sign In"><span>Sign In</span></a>`
 
 ## Create Sub Organizations in a tenant
-Please refer this [page](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs) for the APIs to create organizations and users belonging to a tenant.
+Please refer to this [wiki page](https://github.com/project-sunbird/sunbird-commons/wiki/Partner-Organization-and-User-APIs) for the APIs to create organizations and users belonging to a tenant.
