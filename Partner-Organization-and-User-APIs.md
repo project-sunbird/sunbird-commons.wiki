@@ -158,7 +158,8 @@ Updates an existing user.
       "email": "user.email@test.com", //required
       "emailVerified": true, //required
       "phone": "9900032121",
-      "phoneVerified": true
+      "phoneVerified": true,
+      "position": "position of the person in the organisation, e.g.: Principal, Teacher, Student" // optional
    }
 }
 ```
