@@ -159,7 +159,6 @@ Updates an existing user.
       "emailVerified": true, //required
       "phone": "9900032121",
       "phoneVerified": true,
-      "position": "position of the person in the organisation, e.g.: Principal, Teacher, Student" // optional
    }
 }
 ```
@@ -201,6 +200,7 @@ Adds a member to the organization
       "provider": "channel of the tenant to which the organization belongs to, e.g.: ap", //required
       "userName": "username with which the user is created", // required
       "role": "member/content-creator/admin", //optional, default to member if not provided
+      "position": "position of the person in the organisation, e.g.: Principal, Teacher, Student" // optional
    }
 }
 ```
