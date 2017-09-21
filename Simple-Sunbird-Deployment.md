@@ -13,6 +13,6 @@
 - Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
 - Run `cd {sunbird-devops}/deploy`.
 - Run `install-deps.sh`. This will install docker, ansible and initialise docker swarm.
-- Run `db-init.sh`. [WIP]
+- Run `db-init.sh`. [Currently not there, its WIP]
 - Run `deploy-ansible.sh`. This will setup all the sunbird core services.
 - Verify the installation by running `docker service ls`.
