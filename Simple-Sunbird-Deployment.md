@@ -25,3 +25,5 @@
 ### Instructions for testing the simple setup
 
 ### Instructions for updating/redeploying the simple setup
+
+### Instructions for updating logo/assets/resource bundles/etc
