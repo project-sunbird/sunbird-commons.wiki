@@ -21,3 +21,7 @@
 - (Insert configuration step)
 - Run `setup-api.sh`. This will onboard various APIs and consumer groups [WIP: Kiran]
 - (Is re-deploy required?)
+
+### Instructions for testing the simple setup
+
+### Instructions for updating/redeploying the simple setup
