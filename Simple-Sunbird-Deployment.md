@@ -1,5 +1,5 @@
 ### Pre-requisites for running the simple deployment
-- Ubuntu OS
+- Ubuntu 16.04 OS
 - 4GB RAM
 
 ### Instructions for running the simple setup
