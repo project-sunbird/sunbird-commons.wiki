@@ -17,7 +17,7 @@
 - (Insert configuration step)
 - Run `db-init.sh`. [Currently not there, its WIP]
 - (Insert configuration step)
-- Run `core-deploy.sh`. This will setup all the sunbird core services. [WIP: Manoj please add the ansible commands to add keycloak. Talk to Kiran when in doubt]
+- Run `deploy-core.sh`. This will setup all the sunbird core services. [WIP: Manoj please add the ansible commands to add keycloak. Talk to Kiran when in doubt]
 - (Insert configuration step)
 - Run `setup-api.sh`. This will onboard various APIs and consumer groups [WIP: Kiran]
 - (Is re-deploy required?)
