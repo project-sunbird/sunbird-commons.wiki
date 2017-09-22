@@ -15,7 +15,7 @@
 - (Insert configuration step)
 - Run `install-dbs.sh`. This will install the databases, if needed. [WIP: Manoj]
 - (Insert configuration step)
-- Run `db-init.sh`. [Currently not there, its WIP]
+- Run `init-dbs.sh`. [Currently not there, its WIP]
 - (Insert configuration step)
 - Run `deploy-core.sh`. This will setup all the sunbird core services. [WIP: Manoj please add the ansible commands to add keycloak. Talk to Kiran when in doubt]
 - (Insert configuration step)
