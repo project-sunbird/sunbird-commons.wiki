@@ -16,19 +16,15 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 - [5 mins] Modify all the configurations under `# DB CONFIGURATION` block
 - Run `cd {sunbird-devops}/deploy`.
 - [5 mins] Run `sudo ./install-dbs.sh`. This script takes roughly and will install the databases.
+- [1 min] Run `init-dbs.sh` to initialize the DB.
 #### application-server setup
 - SSH into `application-server`.
 - Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
-- Copy over the configuration and modify the `# APPLICATION CONFIGURATION` block
-- [5 mins] Modify all the configurations under `# DB CONFIGURATION` block
-- Run `install-deps.sh`. This will install docker, ansible and initialise docker swarm.
-- (Insert configuration step)
-- (Insert configuration step)
-- Run `init-dbs.sh`. [Currently not there, its WIP]
-- (Insert configuration step)
-- Run `deploy-core.sh`. This will setup all the sunbird core services. [WIP: Manoj please add the ansible commands to add keycloak. Talk to Kiran when in doubt]
-- (Insert configuration step)
-- Run `deploy-apis.sh`. This will onboard various APIs and consumer groups [WIP: Kiran]
+- Copy over the configuration file to this machine and 
+- [5 mins] Modify all the configurations under `# APPLICATION CONFIGURATION` block
+- Run `install-deps.sh`. This will install dependencies.
+- Run `deploy-core.sh`. This will setup all the sunbird core services. 
+- Run `deploy-apis.sh`. This will onboard various APIs and consumer groups
 - (Is re-deploy required?)
 
 ### Instructions for testing the simple setup
