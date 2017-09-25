@@ -29,12 +29,16 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 - Run `cd sunbird-devops/deploy`
 - Run `sudo ./install-deps.sh`. This will install dependencies.
 - Run `sudo ./deploy-apis.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This will onboard various APIs and consumer groups.
+
+**Note:** Next 2 steps are necessary only when the application is being deployed for the first time and could be skipped for subsequent deploys.
+
 - Above script will print the JWT token that needs to be updated back in the application configuration. To find the token search the previous script output log and look for "JWT token for player is :", copy the corresponding token. Example output log below, copy the token which is in italics:
 
   changed: [localhost] => {"changed": true, "cmd": "python /tmp/kong-api-scripts/kong_consumers.py 
   /tmp/kong_consumers.json ....... "**JWT token for player is :** 
   *eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJlMzU3YWZlOTRmMjA0YjQxODZjNzNmYzQyMTZmZDExZSJ9.L1nIxwur1a6xVmoJZT7Yc0Ywzlo4v-pBVmrdWhJaZro*", "Updating rate_limit for consumer player for API cr......"]}
 
+- Update `sunbird_api_auth_token` in you configuration with the above copied token. 
 - Run `sudo ./deploy-core.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This will setup all the sunbird core services. 
 - (Is re-deploy required?)
 
