@@ -70,3 +70,5 @@ This document assumes the following pre-requisites:
     ```
 
 9. The site.csr and site.cnf files are not needed by the sunbird proxy service, but you will need them if you want to generate a new site certificate. Protect the root-ca.key file.
+
+10. Sunbird proxy service will need site.key and site.crt.
