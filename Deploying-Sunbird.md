@@ -24,10 +24,11 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 - [5 mins] Modify all the configurations under `# APPLICATION CONFIGURATION` block
 - Run `install-deps.sh`. This will install dependencies.
 - Run `deploy-core.sh`. This will setup all the sunbird core services. 
-- Run `deploy-apis.sh`. This will onboard various APIs and consumer groups
+- Run `deploy-apis.sh`. This will onboard various APIs and consumer groups.
 - (Is re-deploy required?)
 
 ### Instructions for testing the simple setup
+[WIP] Rayulu, can you put in some steps to check if the installation is working. This is more like a functional check (this is not a smoke test, I know the smoke tests)
 
 ### Instructions for updating/redeploying the simple setup
 
