@@ -40,6 +40,7 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 
 - Update `sunbird_api_auth_token` in you configuration with the above copied token. 
 - Run `sudo ./deploy-core.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This will setup all the sunbird core services. 
+- Run `sudo ./deploy-proxy.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This will setup sunbird proxy services. 
 
 ### Instructions for testing the simple setup
 [WIP] Rayulu, can you put in some steps to check if the installation is working. This is more like a functional check (this is not a smoke test, I know the smoke tests)
