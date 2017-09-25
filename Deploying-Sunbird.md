@@ -13,22 +13,23 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 
 #### db-server setup
 - SSH into the `db-server`.
-- Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
+- Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`
 - We need to generate configuration(from sample config) for the environment before starting deployment
 - Run `./sunbird-devops/deploy/generate-config.sh <implementation-name> <environment-name>`. Example `./sunbird-devops/deploy/generate-config.sh ntp staging`. This creates `<implementation-name>-devops` directory with sample configurations using [ansible directory structure](http://docs.ansible.com/ansible/latest/playbooks_best_practices.html#alternative-directory-layout)
 - [5 mins] Modify all the configurations under `# DB CONFIGURATION` block in `<implementation-name>-devops/ansible/inventories/<environment-name>/group_vars/<environment-name>`
-- Run `cd sunbird-devops/deploy`.
+- Run `cd sunbird-devops/deploy`
 - [5 mins] Run `sudo ./install-dbs.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This script takes roughly 10-15 mins (in an environment with fast internet) and will install the databases.
 - [1 min] Run `sudo ./init-dbs.sh <implementation-name>-devops/ansible/inventories/<environment-name>` to initialize the DB.
 
 #### application-server setup
 - SSH into `application-server`.
-- Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
-- Copy over the configuration file to this machine and 
+- Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`
+- Copy over the configuration directory (`<implementation-name>-devops`) to this machine
 - [5 mins] Modify all the configurations under `# APPLICATION CONFIGURATION` block
-- Run `install-deps.sh`. This will install dependencies.
-- Run `deploy-core.sh`. This will setup all the sunbird core services. 
-- Run `deploy-apis.sh`. This will onboard various APIs and consumer groups.
+- Run `cd sunbird-devops/deploy`
+- Run `sudo ./install-deps.sh`. This will install dependencies.
+- Run `sudo ./deploy-apis.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This will onboard various APIs and consumer groups.
+- Run `sudo ./deploy-core.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This will setup all the sunbird core services. 
 - (Is re-deploy required?)
 
 ### Instructions for testing the simple setup
