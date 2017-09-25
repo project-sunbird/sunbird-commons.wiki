@@ -18,8 +18,9 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 - Run `./sunbird-devops/deploy/generate-config.sh <implementation-name> <environment-name>`. Example `./sunbird-devops/deploy/generate-config.sh ntp staging`. This creates `<implementation-name>-devops` directory with sample configurations using [ansible directory structure](http://docs.ansible.com/ansible/latest/playbooks_best_practices.html#alternative-directory-layout)
 - [5 mins] Modify all the configurations under `# DB CONFIGURATION` block in `<implementation-name>-devops/ansible/inventories/<environment-name>/group_vars/<environment-name>`
 - Run `cd sunbird-devops/deploy`.
-- [5 mins] Run `sudo ./install-dbs.sh`. This script takes roughly and will install the databases.
+- [5 mins] Run `sudo ./install-dbs.sh <implementation-name>-devops/ansible/inventories/<environment-name>`. This script takes roughly 10-15 mins (in an environment with fast internet) and will install the databases.
 - [1 min] Run `init-dbs.sh` to initialize the DB.
+
 #### application-server setup
 - SSH into `application-server`.
 - Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
