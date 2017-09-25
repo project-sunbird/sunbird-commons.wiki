@@ -10,12 +10,17 @@ You will be running applications and services on 1 server and the DBs on the oth
 
 ### Setup
 We will be setting up the `db-server` first and then configure and setup the `application-server`.
-#### DB Setup
+#### db-server setup
 - SSH into the `db-server`.
 - Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
-- Modify all the configurations under `# DB CONFIGURATION` block
+- [5 mins] Modify all the configurations under `# DB CONFIGURATION` block
 - Run `cd {sunbird-devops}/deploy`.
-- Run `install-dbs.sh`. This will install the databases, if needed. [WIP: Manoj]
+- [5 mins] Run `sudo ./install-dbs.sh`. This script takes roughly and will install the databases.
+#### application-server setup
+- SSH into `application-server`.
+- Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
+- Copy over the configuration and modify the `# APPLICATION CONFIGURATION` block
+- [5 mins] Modify all the configurations under `# DB CONFIGURATION` block
 - Run `install-deps.sh`. This will install docker, ansible and initialise docker swarm.
 - (Insert configuration step)
 - (Insert configuration step)
