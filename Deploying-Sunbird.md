@@ -14,7 +14,7 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 - SSH into the `db-server`.
 - Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
 - [5 mins] Modify all the configurations under `# DB CONFIGURATION` block
-- Run `cd {sunbird-devops}/deploy`.
+- Run `cd sunbird-devops/deploy`.
 - [5 mins] Run `sudo ./install-dbs.sh`. This script takes roughly and will install the databases.
 - [1 min] Run `init-dbs.sh` to initialize the DB.
 #### application-server setup
