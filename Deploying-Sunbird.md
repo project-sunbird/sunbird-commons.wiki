@@ -10,10 +10,13 @@ You will be running applications and services on 1 server and the DBs on the oth
 
 ### Setup
 We will be setting up the `db-server` first and then configure and setup the `application-server`.
+
 #### db-server setup
 - SSH into the `db-server`.
 - Clone the sunbird-devops repo using `git clone https://github.com/project-sunbird/sunbird-devops.git`.
-- [5 mins] Modify all the configurations under `# DB CONFIGURATION` block
+- We need to generate configuration(from sample config) for the environment before starting deployment
+- Run `./sunbird-devops/deploy/generate-config.sh <implementation-name> <environment-name>`. Example `./sunbird-devops/deploy/generate-config.sh ntp staging`. This creates `<implementation-name>-devops` directory with sample configurations using [ansible directory structure](http://docs.ansible.com/ansible/latest/playbooks_best_practices.html#alternative-directory-layout)
+- [5 mins] Modify all the configurations under `# DB CONFIGURATION` block in `<implementation-name>-devops/ansible/inventories/<environment-name>/group_vars/<environment-name>`
 - Run `cd sunbird-devops/deploy`.
 - [5 mins] Run `sudo ./install-dbs.sh`. This script takes roughly and will install the databases.
 - [1 min] Run `init-dbs.sh` to initialize the DB.
