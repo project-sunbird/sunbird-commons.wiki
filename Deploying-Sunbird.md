@@ -39,7 +39,9 @@ We will be setting up the `db-server` first and then configure and setup the `ap
   /tmp/kong_consumers.json ....... "**JWT token for player is :**
   *eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJlMzU3YWZlOTRmMjA0YjQxODZjNzNmYzQyMTZmZDExZSJ9.L1nIxwur1a6xVmoJZT7Yc0Ywzlo4v-pBVmrdWhJaZro*", "Updating rate_limit for consumer player for API cr......"]}
 
-- Update `sunbird_api_auth_token` in you configuration with the above copied token. 
+- Update `sunbird_api_auth_token` in your configuration with the above copied token. 
+- Obtain API token from Ekstep platform by following steps listed [here](https://github.com/project-sunbird/sunbird-commons/wiki/Obtaining-API-token-for-accessing-ekstep-APIs)
+- Update `sunbird_ekstep_api_key` in your configuration with the API token obtained from ekstep portal. 
 - Run `sudo ./deploy-core.sh <implementation-devops-dir>/ansible/inventories/<environment-name>`. This will setup all the sunbird core services. 
 - Run `sudo ./deploy-proxy.sh <implementation-devops-dir>/ansible/inventories/<environment-name>`. This will setup sunbird proxy services. 
 
