@@ -12,4 +12,8 @@ Follow interactive web based tutorials for docker and swarm online
 
 ## Prometheus (Monitoring)
 
+Please understand overview of prometheus in https://prometheus.io/docs/introduction/overview/
+
+Try this simple walkthrough of prometheus setup to get hands on experience https://github.com/stefanprodan/dockprom
+
 ## ELK (Log Aggregation)
