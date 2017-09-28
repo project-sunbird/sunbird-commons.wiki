@@ -46,7 +46,7 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 - Run `sudo ./deploy-proxy.sh <implementation-devops-dir>/ansible/inventories/<environment-name>`. This will setup sunbird proxy services. 
 
 ### Instructions for testing the simple setup
-[WIP] Rayulu, can you put in some steps to check if the installation is working. This is more like a functional check (this is not a smoke test, I know the smoke tests)
+- Browse Sunbird Portal by accessing https://{proxy_server_name}/ (publicly accessible URL, it could be the load balancer URL or the actual domain name for production).
 
 ### Instructions for updating/redeploying the simple setup
 To update/redeploy sunbird please follow these steps:
