@@ -8,7 +8,7 @@ Following open-source tools/frameworks have been used
 - Docker Hub (Image Registry)
 
 #### Deployment Pipeline Architecture
-[[https://github.com/project-sunbird/sunbird-commons/blob/master/img/Sunbird Deployment Pipeline Architecture.jpg|alt=octocat]]
+[[images/Sunbird Deployment Pipeline Architecture.jpg|alt=pipeline-architecture]]
 [Link](https://docs.google.com/drawings/d/1ICxnRwfxa5Rnmu4ow0Y2ay7RL0c3UQ3yP4qgxB0WpxU/edit)
 
 - Sunbird has two deployment environments, `dev` and `staging`.
