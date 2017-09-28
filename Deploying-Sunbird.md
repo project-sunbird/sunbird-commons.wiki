@@ -50,7 +50,7 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 
 ### Instructions for updating/redeploying the simple setup
 To update/redeploy sunbird please follow these steps:
-- Update the Sunbird image versions to latest gold version.
+- Update the Sunbird image versions to latest gold version (e.g. [player version](https://github.com/project-sunbird/sunbird-devops/blob/master/deploy/deploy-core.sh#L15)).
 - Update the configuration as per Sunbird release notes.
 - Run cd sunbird-devops/deploy
 - Run sudo ./deploy-apis.sh <implementation-devops-dir>/ansible/inventories/<environment-name>. This will onboard various APIs and consumer groups.
