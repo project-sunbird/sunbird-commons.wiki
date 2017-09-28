@@ -49,5 +49,10 @@ We will be setting up the `db-server` first and then configure and setup the `ap
 [WIP] Rayulu, can you put in some steps to check if the installation is working. This is more like a functional check (this is not a smoke test, I know the smoke tests)
 
 ### Instructions for updating/redeploying the simple setup
-
-### Instructions for updating logo/assets/resource bundles/etc
+To update/redeploy sunbird please follow these steps:
+- Update the Sunbird image versions to latest gold version.
+- Update the configuration as per Sunbird release notes.
+- Run cd sunbird-devops/deploy
+- Run sudo ./deploy-apis.sh <implementation-devops-dir>/ansible/inventories/<environment-name>. This will onboard various APIs and consumer groups.
+- Run sudo ./deploy-core.sh <implementation-devops-dir>/ansible/inventories/<environment-name>. This will setup all the sunbird core services.
+Run sudo ./deploy-proxy.sh <implementation-devops-dir>/ansible/inventories/<environment-name>. This will setup sunbird proxy services.
