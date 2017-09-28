@@ -11,7 +11,7 @@ You may refer to https://github.com/project-sunbird/sunbird-devops/tree/master/p
 Sometimes, the dependencies may not be generic and cumbersome to install for every execution of the job. In such scenarios, you may build a custom slave agent by writing a slave ```Dockerfile```. Examples of custom slave agents are:
 - https://github.com/project-sunbird/sunbird-devops/blob/master/images/api-manager-jenkins-swarm-agent/Dockerfile
 - https://github.com/project-sunbird/sunbird-devops/blob/master/images/reporter-jenkins-swarm-agent/Dockerfile
-You will need to define a custom label, so that your job can execute on a custom slave agent. The label should match the label allocated to the slave agent. Example: https://github.com/project-sunbird/sunbird-devops/blob/master/cloud/stacks/jenkins/jenkins-reporter-slave.yml
+You will need to define a custom label, so that your job can execute on a custom slave agent. The label should match the label allocated to the slave agent.
 
 #### Operational aspects
 You may need to just define your slave Dockerfile and hand it over to the DevOps team. Soon, this process of registry will be automated.
