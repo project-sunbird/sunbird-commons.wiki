@@ -1,7 +1,7 @@
 #### Purpose
 This document explains the Sunbird Deployment Pipeline, the tools and standards used to create the pipeline. The standards make is simple to discover the existing pipelines and also to setup pipelines for new services.
 
-### Tools used
+#### Tools used
 Following open-source tools/frameworks have been used
 - Jenkins
 - Ansible
@@ -14,4 +14,9 @@ Following open-source tools/frameworks have been used
 - Single Jenkins Master is used for both the environments.
 - Each environment has Jenkins agent [service](https://docs.docker.com/engine/swarm/services/) (jenkins agent which runs as a docker container) which is used by the Master to run jobs. Dockerfile for building this image is [here](https://github.com/project-sunbird/sunbird-devops/blob/master/images/android-jenkins-swarm-agent/Dockerfile.alpine)
 - Depending on the number of jobs being executed Jenkins agent service could be either [scaled up or down](https://docs.docker.com/engine/reference/commandline/service_scale/).
+- The default Jenkins agent is based on [alpine distribution](https://hub.docker.com/_/alpine/) and the jobs are expected to install any dependencies as part of the job run. 
 - There is also a Jenkins Build Agent which runs natively (not a docker container) on a VM in `dev` environment. This could be used for running jobs which cannot be run on Jenkins agent service (docker container). **Note:** As a best practice we recommend that jobs be run on the container agent, so that scaling becomes easy, if required. Running the job on a VM agent is discouraged and should be treated as a short term solution.
+
+
+#### Footnotes
+[1] For cases where installing dependencies as part of the job run is not possible, a custom image could be built with the required dependencies and this could be used to run a Jenkins agent service where the jobs run. More details could be found in this [wiki](https://github.com/project-sunbird/sunbird-commons/wiki/Custom-Jenkins-slave-agents)
