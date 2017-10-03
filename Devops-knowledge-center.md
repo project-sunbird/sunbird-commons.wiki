@@ -5,7 +5,7 @@
 * [Logspout + ELK (Log Aggregation)](logspout--elk-log-aggregation)
 * [Ansible](#ansible)
 * [Jenkins](#jenkins)
-* [Sunbird Deployment Pipeline](#Sunbird Deployment Pipeline)
+* [Sunbird Deployment Pipeline](#sunbird-deployment-pipeline)
 
 ## Docker & Docker Swarm
 
