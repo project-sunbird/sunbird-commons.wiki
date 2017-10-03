@@ -28,7 +28,7 @@ Please try this simple walkthrough tutorial to get hands on experience on log ar
 ## Ansible
 
 ## Jenkins
-Please try these [guided tours](https://jenkins.io/doc/pipeline/tour/getting-started/#prerequisites) to learn about Jenkins
+Please try these [guided tours](https://jenkins.io/doc/pipeline/tour/getting-started/#prerequisites) to learn about Jenkins.
 
 ## Sunbird Deployment Pipeline
 This [wiki](https://github.com/project-sunbird/sunbird-commons/wiki/Sunbird-Deployment-Pipeline-Overview) details how Sunbird Deployment pipeline is setup.
