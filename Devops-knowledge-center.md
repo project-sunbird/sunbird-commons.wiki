@@ -5,6 +5,7 @@
 * [Logspout + ELK (Log Aggregation)](logspout--elk-log-aggregation)
 * [Ansible](#ansible)
 * [Jenkins](#jenkins)
+* [Sunbird Deployment Pipeline](#Sunbird Deployment Pipeline)
 
 ## Docker & Docker Swarm
 
@@ -27,3 +28,6 @@ Please try this simple walkthrough tutorial to get hands on experience on log ar
 ## Ansible
 
 ## Jenkins
+
+## Sunbird Deployment Pipeline
+This [wiki](https://github.com/project-sunbird/sunbird-commons/wiki/Sunbird-Deployment-Pipeline-Overview) details how Sunbird Deployment pipeline is setup.
