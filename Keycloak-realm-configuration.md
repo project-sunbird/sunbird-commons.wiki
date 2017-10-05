@@ -1,4 +1,4 @@
-Sunbird uses Keycloak as the identity and authentication provider. Once the sunbird services are set up, navigate to https://sunbird.example.com/auth/admin (replace the domain with yours) to access the Keycloak administration. 
+Sunbird uses Keycloak as the identity and authentication provider. Once the sunbird services are set up, navigate to https://sunbird.example.com/auth/admin (Assuming you've set up sunbird on sunbird.example.com) to access the Keycloak administration. 
 
 Once you are in the administration console, follow the steps below to set up the clients and the secrets.
 
