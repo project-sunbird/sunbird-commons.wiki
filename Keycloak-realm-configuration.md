@@ -55,14 +55,14 @@ Go to the `Credentials` tab and regenerate the Secret and Registration Access To
 
 
 ### Below are the list application environment variables which uses keycloak 
-sunbird_sso_url:                     #player service
-sunbird_sso_realm:                   #player service
-sunbird_sso_client_id:               #player service
-sunbird_portal_auth_server_url:      #player service
-sunbird_portal_auth_server_client:   #player service
-sunbird_trampoline_client_id:        #player service
-sunbird_keycloak_authServerUrl:      #content service
-sunbird_keycloak_realm:              #content service
-sunbird_keycloak_clientId:           #content service
-sunbird_keycloak_public:             #content service
+sunbird_sso_url:                     
+sunbird_sso_realm:                   
+sunbird_sso_client_id:               
+sunbird_portal_auth_server_url:      
+sunbird_portal_auth_server_client:   
+sunbird_trampoline_client_id:        
+sunbird_keycloak_authServerUrl:      
+sunbird_keycloak_realm:              
+sunbird_keycloak_clientId:          
+sunbird_keycloak_public:            
 
