@@ -54,15 +54,33 @@ Go to the `Credentials` tab and regenerate the Secret and Registration Access To
 - Go to the `Credentials` tab and regenerate the Secret and Registration Access Token. Note both, you will need them in a later step
 
 
-## Update sunbird config to use secrets
-sunbird_sso_url:                     
-sunbird_sso_realm:                   
-sunbird_sso_client_id:               
-sunbird_portal_auth_server_url:      
-sunbird_portal_auth_server_client:   
-sunbird_trampoline_client_id:        
-sunbird_keycloak_authServerUrl:      
-sunbird_keycloak_realm:              
-sunbird_keycloak_clientId:          
-sunbird_keycloak_public:            
+## Update sunbird config which uses keycloak.    
+                              
+**sunbird_sso_client_id**: keycloak client id           (used by actor service)
+
+**sunbird_sso_url**: url for keycloak server            (used by actor service)
+
+**sunbird_sso_realm**: keycloak realm name              (used by actor service)
+
+**sunbird_sso_username**: keycloak user name            (used by actor service)
+
+**sunbird_sso_password**: keycloak password             (used by actor service)
+
+**sunbird_sso_client_secret** : client secret (not mandatory)
+
+**sunbird_portal_auth_server_url**: authserver url      (used by player service)   
+ 
+**sunbird_portal_auth_server_client**:(string Eg)       (used by player service)
+
+**sunbird_trampoline_client_id**:                       (used by player service)  
+
+**sunbird_trampoline_secret**:                          (used by player service)         
+      
+**sunbird_keycloak_authServerUrl**: auth server url     (used by content service)  
+  
+**sunbird_keycloak_realm**:   keycloak realm            (used by content service)   
+  
+**sunbird_keycloak_clientId**:  keycloak client id      (used by content service)      
+
+**sunbird_keycloak_public**: sunbird keycloak public    (used by content service)      
 
