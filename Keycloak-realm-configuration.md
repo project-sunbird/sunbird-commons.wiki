@@ -54,7 +54,7 @@ Go to the `Credentials` tab and regenerate the Secret and Registration Access To
 - Go to the `Credentials` tab and regenerate the Secret and Registration Access Token. Note both, you will need them in a later step
 
 
-### Below are the list application environment variables which uses keycloak 
+## Update sunbird config to use secrets
 sunbird_sso_url:                     
 sunbird_sso_realm:                   
 sunbird_sso_client_id:               
