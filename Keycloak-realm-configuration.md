@@ -3,7 +3,7 @@ Sunbird uses Keycloak as the identity and authentication provider. Once the sunb
 Once you are in the administration console, follow the steps below to set up the clients and the secrets.
 
 ## Import Realm
-To simplify configuration, sunbird provides a ready realm that you can import and start using. Download the realm [from here](https://github.com/project-sunbird/sunbird-commons/blob/master/files/keycloak-realm.json). To import the realm, use the 'Add realm' button (check screenshot). On the import screen, choose the json file and then click 'Create'.
+To simplify configuration, sunbird provides a ready realm that you can import and start using. Download the realm [from here](https://raw.githubusercontent.com/project-sunbird/sunbird-commons/master/files/keycloak-realm.json). To import the realm, use the 'Add realm' button (check screenshot). On the import screen, choose the json file and then click 'Create'.
 
 Once the realm is imported ensure the realm is chosen as the active realm before proceeding with the rest of the configuration
 
