@@ -51,9 +51,7 @@ Go to the `Credentials` tab and regenerate the Secret and Registration Access To
 
 ### trampoline
 - Change the Root URL to `https://sunbird.example.com`
-- Go to the `Credentials` tab and regenerate the Secret and Registration Access Token. Note both, you will need them in a later step.
-
-## Add Secrets to Sunbird configuration
+- Go to the `Credentials` tab and regenerate the Secret and Registration Access Token. Note both, you will need them in a later step
 
 
 
