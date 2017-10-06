@@ -1,4 +1,12 @@
-Sunbird uses Keycloak as the identity and authentication provider. Once the sunbird services are set up, navigate to https://sunbird.example.com/auth/admin (Assuming you've set up sunbird on sunbird.example.com) to access the Keycloak administration. 
+Sunbird uses Keycloak as the identity and authentication provider. Once the sunbird services are set up, navigate to https://sunbird.example.com/auth/admin (Assuming you've set up sunbird on sunbird.example.com) to access the Keycloak administration.
+
+## Setting the Admin password 
+1. Log into the docker container which is running your keycloak service.
+2. Change to the keycloak root directory (most likely /opt/jboss/keycloak)
+3. Run the following script to set the administrative user and password
+    $ ./bin/add-user-keycloak.sh -u <admin> -p <yourpassword>
+
+The script will run and create the admin user and password. You can now log into the administration console using these credentials.
 
 Once you are in the administration console, follow the steps below to set up the clients and the secrets.
 
