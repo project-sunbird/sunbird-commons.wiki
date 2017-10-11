@@ -2,7 +2,7 @@
 
 * [Docker & Docker Swarm](#docker--docker-swarm)
 * [Prometheus (Monitoring)](#prometheus-monitoring)
-* [Logspout + ELK (Log Aggregation)](logspout--elk-log-aggregation)
+* [Logspout + ELK (Log Aggregation)](#logspout--elk-log-aggregation)
 * [Ansible](#ansible)
 * [Jenkins](#jenkins)
 * [Sunbird Deployment Pipeline](#sunbird-deployment-pipeline)
