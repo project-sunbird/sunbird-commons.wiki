@@ -1,8 +1,8 @@
 Sunbird supports configuration of multiple tenants (or channels) in a single instance. Each tenant can deploy their custom home page, logo and favicon to be displayed in portal and mobile app for users of that tenant. 
 
-## Instructions
+## Packaging
 
-- Create a folder for each tenant. The folder should be have the channel name of the tenant as the folder name.
+- Create a folder for each tenant. The folder should have the channel name of the tenant as the folder name.
 - Custom html and images of the tenant should be copied to the above folder as per the below specifications:
   - The home page html file should be named "index.html". All the dependent files (like js, css and images) used by the home page should be either 
     - within the package and referred using relative paths from "index.html"
@@ -12,13 +12,14 @@ Sunbird supports configuration of multiple tenants (or channels) in a single ins
     - an icon (to be displayed as browser favicon) which should be named as "favicon.ico"
     - poster image (to be used as flash screen in the mobile app) which should be named as "poster.png"
 
-The above package should be placed inside `<APP-FOLDER>/tenant/`
-
-Find below Example package structure which is having sunbird_1 as one of the tenant
+Find below example package structure of tenant (`sunbird_1` is the channel name of the tenant) specific custom home page and images:
 
 ![](https://github.com/project-sunbird/sunbird-commons/blob/master/Screen%20Shot%202017-10-12%20at%2010.36.58%20PM.png?raw=true)
 
-	
+## Deployment
+
+The above package should be placed inside a folder named `tenant`.
+
 open web page in browser with `/sunbird_1` after web site url,
 for example: http://www.sunbird.org/sunbird_1
 
