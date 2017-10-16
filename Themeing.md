@@ -52,7 +52,7 @@ P.S :: All the themes generated will be stored in src/app/themes
 
   
 
-##Modifying Theme
+## Modifying Theme
 
 1.  Copy the default theme from src/semantic/src/themes and change the name of it.
 		
