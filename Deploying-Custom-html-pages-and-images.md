@@ -24,6 +24,10 @@ If sunbird portal is deployed using docker, the custom package of the tenant (e.
 ### Non-Docker deployment
 If running the sunbird portal as node.js application directly on the VM, the package (e.g. `sunbird_1` folder) should be copied to `<app>/tenant` folder.
 
+## Accessing the custom home page
 Once the sunbird services are set up, navigate to https://sunbird.example.com/sunbird_1 (Assuming you've set up sunbird on sunbird.example.com) to access the custom home page.
 
-By changing `sunbird_default_tenant` variable in environment to `sunbird_1`	this tenant becomes default home page and on opening url (example : http://www.sunbird.org) it will open sunbird_1 as home page without adding /sunbird_1 at the end of the url.
+To use a tenant's custom home page & logo as default home page & logo for your sunbird installation, the variable `sunbird_default_tenant` in <implementation-name>-devops/ansible/inventories/<environment-name>/group_vars/<environment-name> should be updated to use the tenant's channel name.
+
+For example, set `sunbird_default_tenant: sunbird_1` and re-deploy the portal service. https://sunbird.example.com/ will now display the custom home page configured for the tenant `sunbird_1`.
+ 
