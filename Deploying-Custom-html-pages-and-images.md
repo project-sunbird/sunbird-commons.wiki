@@ -12,15 +12,18 @@ Sunbird supports configuration of multiple tenants (or channels) in a single ins
     - an icon (to be displayed as browser favicon) which should be named as "favicon.ico"
     - poster image (to be used as flash screen in the mobile app) which should be named as "poster.png"
 
-Find below example package structure of tenant (`sunbird_1` is the channel name of the tenant) specific custom home page and images:
+## Deployment
+
+The above package should be placed inside a folder named `tenant`. Find below example package structure of tenant (`sunbird_1` is the channel name of the tenant) specific custom home page and images:
 
 ![](https://github.com/project-sunbird/sunbird-commons/blob/master/Screen%20Shot%202017-10-12%20at%2010.36.58%20PM.png?raw=true)
 
-## Deployment
+### Docker deployment
+If sunbird portal is deployed using docker, the custom package of the tenant (e.g. sunbird_1) should be copied to a extensions folder (e.g. /data/extensions/tenant) on the docker swarm nodes and the volume should be mounted on the docker container. Please refer this [wiki](https://github.com/project-sunbird/sunbird-devops/blob/master/Installation.md#additional-config-to-customize-sunbird-instance) for instructions on configuring the mount volume.
 
-The above package should be placed inside a folder named `tenant`.
+### Non-Docker deployment
+If running the sunbird portal as node.js application directly on the VM, the package (e.g. `sunbird_1` folder) should be copied to `<app>/tenant` folder.
 
-open web page in browser with `/sunbird_1` after web site url,
-for example: http://www.sunbird.org/sunbird_1
+Once the sunbird services are set up, navigate to https://sunbird.example.com/sunbird_1 (Assuming you've set up sunbird on sunbird.example.com) to access the custom home page.
 
 By changing `sunbird_default_tenant` variable in environment to `sunbird_1`	this tenant becomes default home page and on opening url (example : http://www.sunbird.org) it will open sunbird_1 as home page without adding /sunbird_1 at the end of the url.
