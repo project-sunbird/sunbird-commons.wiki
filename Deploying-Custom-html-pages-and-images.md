@@ -7,7 +7,7 @@ Sunbird supports configuration of multiple tenants (or channels) in a single ins
   - The home page html file should be named "index.html". All the dependent files (like js, css and images) used by the home page should be either 
     - within the package and referred using relative paths from "index.html"
     - or hosted in a CDN and referred by the full CDN URL from the html files
-  - The logo of the tenant should be with the name "logo.png"
+  - The logo of the tenant should be with the name "logo.png" (max width, height should be 200px, 80px)
   - Optionally, tenants can also configure the following:
     - an icon (to be displayed as browser favicon) which should be named as "favicon.ico"
     - poster image (to be used as flash screen in the mobile app) which should be named as "poster.png"
