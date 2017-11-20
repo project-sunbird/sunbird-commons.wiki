@@ -40,7 +40,7 @@ Navigate to Manage > Users and create a new user. Put the username as `user-mana
 
 Next, update the Client roles under Role mappings to ensure that this user has the `manage-users`, `query-users`, `query-groups` and `view-users` roles. The screenshot below has reference configuration.
 
-![Create User Management User](http://www.sunbird.org/files/keycloak-add-user-manager.png)
+![Create User Management User](https://raw.githubusercontent.com/project-sunbird/project-sunbird.github.io/dev/files/keycloak-add-user-manager.png)
 
 Use these username and password values for this user as the values for `sunbird_sso_username` and `sunbird_sso_password` in the configuration.
 
