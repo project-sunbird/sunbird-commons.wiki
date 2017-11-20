@@ -35,6 +35,9 @@ Once the realm is imported ensure the realm is chosen as the active realm before
 ## SMTP Configuration
 Email configuration is needed to ensure password reset and user management flows work smoothly. Navigate to `Realm Settings > Email`. Fill up the SMTP credentials and use the Test Connection button to verify the SMTP connection is working.
 
+## Create a user who can access the user management API
+Navigate to Manage > Users and create a new user. Put the username as `user-manager`, set the email to be verified and save. After saving, assign a password to this user. Note the password for future steps. Use these username and password values for the `sunbird_sso_username` and `sunbird_sso_password`.
+
 ## Update Client & Secrets
 Navigate to `Clients` and make the changes listed below to each of the clients. Only change the clients listed below. Settings for other clients need not be changed.
 
@@ -51,5 +54,5 @@ Go to the `Credentials` tab and regenerate the Secret and Registration Access To
 
 ### trampoline
 - Change the Root URL to `https://sunbird.example.com`
-- Go to the `Credentials` tab and regenerate the Secret and Registration Access Token. Note both, you will need them in a later step
+- Go to the `Credentials` tab and regenerate the Secret and Registration Access Token. Use the secret as the value for the `sunbird_trampoline_secret` configuration.
 
