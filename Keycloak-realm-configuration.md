@@ -36,7 +36,13 @@ Once the realm is imported ensure the realm is chosen as the active realm before
 Email configuration is needed to ensure password reset and user management flows work smoothly. Navigate to `Realm Settings > Email`. Fill up the SMTP credentials and use the Test Connection button to verify the SMTP connection is working.
 
 ## Create a user who can access the user management API
-Navigate to Manage > Users and create a new user. Put the username as `user-manager`, set the email to be verified and save. After saving, assign a password to this user. Note the password for future steps. Use these username and password values for the `sunbird_sso_username` and `sunbird_sso_password`.
+Navigate to Manage > Users and create a new user. Put the username as `user-manager`, set the email to be verified and save. After saving, assign a password to this user. 
+
+Next, update the Client roles under Role mappings to ensure that this user has the `manage-users`, `query-users`, `query-groups` and `view-users` roles. The screenshot below has reference configuration.
+
+![Create User Management User](http://www.sunbird.org/files/keycloak-add-user-manager.png)
+
+Use these username and password values for this user as the values for `sunbird_sso_username` and `sunbird_sso_password` in the configuration.
 
 ## Update Client & Secrets
 Navigate to `Clients` and make the changes listed below to each of the clients. Only change the clients listed below. Settings for other clients need not be changed.
