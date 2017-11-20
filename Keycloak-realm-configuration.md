@@ -26,9 +26,9 @@ Once you are in the administration console, follow the steps below to set up the
 ## Import Realm
 To simplify configuration, sunbird provides a ready realm that you can import and start using. Download the realm [from here](https://raw.githubusercontent.com/project-sunbird/project-sunbird.github.io/dev/files/keycloak-realm.json). To import the realm, use the 'Add realm' button (check screenshots below). On the import screen, choose the json file and then click 'Create'.
 
-![Add Realm](https://github.com/project-sunbird/project-sunbird.github.io/dev/files/keycloack-add-realm.png?raw=true)
-![Choose JSON](https://github.com/project-sunbird/project-sunbird.github.io/dev/files/keycloak-choose-json.png?raw=true)
-![Import Realm](https://github.com/project-sunbird/project-sunbird.github.io/dev/files/keycloak-import-realm.png?raw=true)
+![Add Realm](http://www.sunbird.org/files/keycloack-add-realm.png)
+![Choose JSON](http://www.sunbird.org/files/keycloak-choose-json.png?raw=true)
+![Import Realm](http://www.sunbird.org/files/keycloak-import-realm.png?raw=true)
 
 Once the realm is imported ensure the realm is chosen as the active realm before proceeding with the rest of the configuration
 
