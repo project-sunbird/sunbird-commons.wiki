@@ -5,8 +5,8 @@ Sunbird have 2 repositories.
 1. [Public](https://github.com/project-sunbird/sunbird-devops)
 2. [Private](https://github.com/ekstep/sunbird-devops)
 
-While private(sunbird-devops) repository contains all inventories and group vars, 
-public(project-sunbird) contains source code of infrastructure.
+While public(Project-sunbird) repository contains the infra sourcecode,
+private(ekstep/sunbird-devops) contains our infra specific inventory and group vars.
 
 > All of these points are applicable to dev/staging environments
 
