@@ -18,7 +18,7 @@ If you're updating a new variable in code, then please follow below guidelines.
 
     > example
     ```
-    version: 1.2.3
+    sunbird_version: "1.2.3"
     ```
 
 - All user defined variables must be initialized in `sunbird-devops/{{ env }}/defaults/main.yml`
