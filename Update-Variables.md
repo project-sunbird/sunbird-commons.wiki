@@ -1,5 +1,13 @@
 ### Notes
 
+Sunbird have 2 repositories.
+
+1. [Public](https://github.com/project-sunbird/sunbird-devops)
+2. [Private](https://github.com/ekstep/sunbird-devops)
+
+While private(sunbird-devops) repository contains all inventories and group vars, 
+public(project-sunbird) contains source code of infrastructure.
+
 > All of these points are applicable to dev/staging environments
 
 Variables can be found in below locations
