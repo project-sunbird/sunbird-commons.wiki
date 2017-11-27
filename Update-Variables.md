@@ -30,7 +30,7 @@ If you're updating a new variable in code, then please follow below guidelines.
     sunbird_version: "1.2.3"
     ```
 
-- All secrets must be preceded with `vault_` and declare in `sunbird-devops/ansible/roles/stack-sunbird/templates/
+- All secrets must be preceded with `vault_` and declare in `sunbird-devops/ansible/roles/stack-sunbird/templates/{{ service_name }}.env
 `
   
     > example 
