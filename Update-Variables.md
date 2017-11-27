@@ -24,6 +24,6 @@ Variables can be found in below locations
 - All vault vars must be preceded with `vault_`.
 
 ```
-    keystore_password: "{{vault_keystore_password}}" #Password to use for encrypting cassandra keystore. Use a strong password.
+    keystore_password: "{{vault_keystore_password}}"
 ```
 
