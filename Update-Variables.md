@@ -1,28 +1,34 @@
 ### Notes
 
-> All of these points are applicable for dev/qa environments
+> All of these points are applicable for dev/staging environments
 
 Variables can be found in below locations
 
-- defaults/main.yml 
+- sunbird-devops/{{ env }}/defaults/main.yml
 
-- group_vars
+- sunbird-devops/{{ env }}/group_vars/main.yml
 
-- secrets
+- sunbird-devops/{{ env }}/secrets.yml
 
 ### Variables: General guidelines
 
--  Static values can be hard-coded in variables.
+If you're updating a new variable in code, then please follow below guidelines.
 
+-  Static values can be hard-coded in `sunbird-devops/{{ env }}/defaults/main.yml`
+
+```
     version: 1.2.3
+```
 
-- All user defined variables must be initialized in `defaults/main.yml`.
+- All user defined variables must be initialized in `sunbird-devops/{{ env }}/defaults/main.yml`
 
 ```
-    sunbird_actor_system_name: ""
+    sunbird_actor_system_name: ""_
 ```
-- All vault vars must be preceded with `vault_`.
 
+- All secrets must be preceded with `vault_` and declare in `sunbird-devops/{{ env }}/defaults/main.yml`
+  
+  
 ```
     keystore_password: "{{vault_keystore_password}}"
 ```
