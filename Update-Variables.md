@@ -23,7 +23,7 @@ If you're updating a new variable in code, then please follow below guidelines.
 - All user defined variables must be initialized in `sunbird-devops/{{ env }}/defaults/main.yml`
 
 ```
-    sunbird_actor_system_name: ""_
+    sunbird_actor_system_name: ""
 ```
 
 - All secrets must be preceded with `vault_` and declare in `sunbird-devops/{{ env }}/defaults/main.yml`
