@@ -1,6 +1,6 @@
 ### Notes
 
-Sunbird have 2 repositories.
+Sunbird has 2 repositories.
 
 1. [Public](https://github.com/project-sunbird/sunbird-devops)
 2. [Private](https://github.com/ekstep/sunbird-devops)
