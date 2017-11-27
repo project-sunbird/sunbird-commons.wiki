@@ -10,16 +10,11 @@ Variables can be found in below locations
 
 - sunbird-devops/{{ env }}/secrets.yml
 
+- sunbird-devops/ansible/roles/stack-sunbird/templates/{{ service_name }}.env
+
 ### Variables: General guidelines
 
 If you're updating a new variable in code, then please follow below guidelines.
-
--  Static values can be hard-coded in `sunbird-devops/{{ env }}/defaults/main.yml`
-
-    > example
-    ```
-    sunbird_version: "1.2.3"
-    ```
 
 - All user defined variables must be initialized in `sunbird-devops/{{ env }}/defaults/main.yml`
 
@@ -28,7 +23,15 @@ If you're updating a new variable in code, then please follow below guidelines.
     sunbird_actor_system_name: ""
     ```
 
-- All secrets must be preceded with `vault_` and declare in `sunbird-devops/{{ env }}/defaults/main.yml`
+-  Static values can be hard-coded in `sunbird-devops/{{ env }}/group_vars/main.yml`
+
+    > example
+    ```
+    sunbird_version: "1.2.3"
+    ```
+
+- All secrets must be preceded with `vault_` and declare in `sunbird-devops/ansible/roles/stack-sunbird/templates/
+`
   
     > example 
     ```
