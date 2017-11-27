@@ -1,29 +1,29 @@
 ### Notes
 
-> All of these points are applicable for dev/staging environments
+> All of these points are applicable to dev/staging environments
 
 Variables can be found in below locations
 
-- sunbird-devops/{{ env }}/defaults/main.yml
+- project-sunbird/sunbird-devops/roles/stack-sunbird/defaults/main.yml
 
-- sunbird-devops/{{ env }}/group_vars/main.yml
+- ekstep/sunbird-devops/inventories/{{ env }}/group_vars/main.yml
 
-- sunbird-devops/{{ env }}/secrets.yml
+- ekstep/sunbird-devops/inventories/{{ env }}/secrets.yml
 
-- sunbird-devops/ansible/roles/stack-sunbird/templates/{{ service_name }}.env
+- project-sunbird/sunbird-devops/ansible/roles/stack-sunbird/templates/{{ service_name }}.env
 
 ### Variables: General guidelines
 
-If you're updating a new variable in code, then please follow below guidelines.
+If you're updating a new variable in the code, then please follow guidelines.
 
-- All user defined variables must be initialized in `sunbird-devops/{{ env }}/defaults/main.yml`
+- All user defined variables must be initialized in `project-sunbird/sunbird-devops/roles/stack-sunbird/defaults/main.yml`
 
     > example
     ```
     sunbird_actor_system_name: ""
     ```
 
--  Static values can be hard-coded in `sunbird-devops/{{ env }}/group_vars/main.yml`
+-  Static values can be hard-coded in `project-sunbird/sunbird-devops/ansible/roles/stack-sunbird/templates/{{ service_name }}.env`
 
     > example
     ```
@@ -35,11 +35,11 @@ If you're updating a new variable in code, then please follow below guidelines.
   
     > example 
     ```
-    keystore_password: "{{vault_keystore_password}}"
+    application_password: "{{vault_application_password}}"
     ```
-    > Actual secret have to be defined in sunbird-devops/{{ env }}/secrets.yml
+    > Actual secret have to be defined in ekstep/sunbird-devops/inventories/{{ env }}/secrets.yml
     ```
-    ansible-vault edit sunbird-devops/{{ env }}/secrets.yml
+    ansible-vault edit ekstep/sunbird-devops/inventories/{{ env }}/secrets.yml
 
-    vault_keystore_password: sample_password_123
+    vault_application_password: sample_password_123
     ```
