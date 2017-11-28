@@ -51,3 +51,14 @@ If you're updating a new variable in the code, then please follow guidelines.
 
     vault_application_password: sample_password_123
     ```
+- All variables must be defined in `setup.md` in respective repositories
+
+    > example
+    ```
+    release-1.2:
+    var1 : this variable is for functionality
+    var2 : this variable is for functionality 2
+
+    release-1.3
+    var3 : this variable is to enable custom functionality
+    var4 : this variable is to configure another functionality
