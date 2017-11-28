@@ -38,6 +38,13 @@ If you're updating a new variable in the code, then please follow guidelines.
     sunbird_version: "1.2.3"
     ```
 
+-  Dynamic/ Platform dependant values must defined in `ekstep/sunbird-devops/inventories/{{ env }}/group_vars/main.yml`
+
+    > example
+    ```
+    sunbird_version: "1.2.3"
+    ```
+
 - All secrets must be preceded with `vault_` and declare in `sunbird-devops/ansible/roles/stack-sunbird/templates/{{ service_name }}.env
 `
   
