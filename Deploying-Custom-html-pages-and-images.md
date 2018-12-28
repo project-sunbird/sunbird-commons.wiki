@@ -11,6 +11,7 @@ Sunbird supports configuration of multiple tenants (or channels) in a single ins
   - Optionally, tenants can also configure the following:
     - an icon (to be displayed as browser favicon) which should be named as "favicon.ico"
     - poster image (to be used as flash screen in the mobile app) which should be named as "poster.png"
+    - "Help" menu for users with Workspace access i.e. CONTENT_CREATOR, COURSE_MENTOR, CONTENT_REVIEWER, TEXTBOOK_REVIEWER, TEXTBOOK_CREATOR
 
 ## Deployment
 
